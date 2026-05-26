@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+
+# 编译产物
+*.o
+*.out
+*.exe
+main
+deepseek_AS
+
+# VS C++ 属性
+CppProperties.json
